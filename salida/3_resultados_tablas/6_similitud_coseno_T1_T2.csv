@@ -1,0 +1,13 @@
+﻿representacion,similitud_coseno_T1_T2
+spaCy: vector promedio de lemas de contenido,0.9729788899421692
+Transformer BETO: embedding agregado por corpus,0.9916322231292725
+Transformer BERT multilingüe: embedding agregado por corpus,0.9706903696060181
+BoW: frecuencias de palabras,0.8788170461052472
+TF-IDF,0.8543786768832119
+Vector de indicadores normalizados (todas las dimensiones),0.8794562185933885
+Vector de indicadores — Léxica,0.9729475571611658
+Vector de indicadores — Morfológica,0.944397734503294
+Vector de indicadores — Sintáctica,0.9850827598192431
+Vector de indicadores — Semántica,0.6818249346722322
+Vector de indicadores — Pragmática,0.8252270215436146
+Vector de indicadores — Estilística,0.93415254821172

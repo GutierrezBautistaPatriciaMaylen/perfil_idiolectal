@@ -1,0 +1,11 @@
+﻿indicador,T1,T2
+longitud media de palabra (caracteres),4.823608316566063,4.802611752887996
+fragmentos / autocorrecciones (abs),13.0,6.0
+fragmentos por 1000 tokens,8.48010437051533,2.939735423811857
+repeticiones consecutivas (abs),10.0,11.0
+repeticiones por 1000 tokens,6.523157208088715,5.389514943655071
+(pausa) pausas prolongadas (abs),2.0,0.0
+(pausa) por 1000 tokens,1.304631441617743,0.0
+(inaudible) (abs),2.0,2.0
+(risas) (abs),0.0,0.0
+(suspiro) (abs),0.0,0.0

@@ -1,0 +1,45 @@
+﻿dimension,indicador,T1,T2,cambio_%,sentido
+Léxica,'siempre' (por 1000 tokens),5.218525766470972,13.718765311121999,162.8858402743753,aumenta en T2
+Morfológica,% adverbios,11.737089201877934,13.611250627825214,15.967855349070826,aumenta en T2
+Morfológica,verbos en pasado (%),52.26130653266332,27.611940298507463,-47.16561423650976,disminuye en T2
+Morfológica,verbos en presente (%),44.72361809045226,70.5223880597015,57.68489015596177,aumenta en T2
+Morfológica,modo Sub (%),1.5075376884422111,7.835820895522388,419.77611940298505,aumenta en T2
+Sintáctica,longitud media (palabras),51.41379310344828,31.603174603174605,-38.53171941703128,disminuye en T2
+Sintáctica,longitud mediana,52.0,21.0,-59.61538461538461,disminuye en T2
+Sintáctica,longitud máxima,126.0,170.0,34.92063492063492,aumenta en T2
+Sintáctica,oraciones simples (%),6.896551724137931,19.047619047619047,176.19047619047623,aumenta en T2
+Sintáctica,subordinadas por oración,5.275862068965517,3.253968253968254,-38.32347753916381,disminuye en T2
+Sintáctica,marcas de subordinación (SCONJ) por 100 palabras,3.6887994634473507,5.123053741838272,38.88132961965207,aumenta en T2
+Sintáctica,coordinación verbal por oración,1.206896551724138,0.7142857142857143,-40.816326530612244,disminuye en T2
+Sintáctica,secuencia VERB+ADP (% de bigramas POS),4.924760601915184,3.5269709543568464,-28.382895343476257,disminuye en T2
+Semántica,campo: familia (% lemas de contenido),9.90566037735849,6.613226452905812,-33.23790438018895,disminuye en T2
+Semántica,campo: trabajo (% lemas de contenido),9.669811320754716,6.012024048096192,-37.826873258712546,disminuye en T2
+Semántica,campo: educación (% lemas de contenido),6.367924528301887,5.210420841683367,-18.17709493060195,disminuye en T2
+Semántica,campo: comunidad (% lemas de contenido),4.716981132075472,1.2024048096192386,-74.50901803607213,disminuye en T2
+Semántica,campo: religión y fiestas (% lemas de contenido),6.132075471698113,0.6012024048096193,-90.19577616772006,disminuye en T2
+Semántica,campo: infancia y juego (% lemas de contenido),2.830188679245283,1.402805611222445,-50.43420173680693,disminuye en T2
+Semántica,campo: juventud y vestimenta (% lemas de contenido),4.952830188679245,0.20040080160320642,-95.95381238667812,disminuye en T2
+Semántica,campo: alimentación (% lemas de contenido),3.5377358490566038,0.8016032064128257,-77.34134936539748,disminuye en T2
+Semántica,campo: memoria y tiempo (% lemas de contenido),4.952830188679245,8.817635270541082,78.0322549861628,aumenta en T2
+Semántica,campo: formación y valores (% lemas de contenido),0.2358490566037736,3.2064128256513027,1259.5190380761521,aumenta en T2
+Semántica,campo: costumbres y celebraciones (% lemas de contenido),0.4716981132075472,4.008016032064128,749.6993987975951,aumenta en T2
+Semántica,eco temático (% palabras en pregunta previa),4.48761745986044,6.704819017125517,49.40709802243326,aumenta en T2
+Pragmática,Incertidumbre (por 1000 tokens),16.307893020221787,8.329250367466928,-48.9250367466928,disminuye en T2
+Pragmática,Énfasis (por 1000 tokens),18.264840182648403,7.839294463498285,-57.079862812346896,disminuye en T2
+Pragmática,Valoración (por 1000 tokens),11.741682974559687,2.939735423811857,-74.96325330720235,disminuye en T2
+Pragmática,"Apelación: ', no' (confirmación) (por 1000 tokens)",6.523157208088715,17.63841254287114,170.39686428221458,aumenta en T2
+Pragmática,marcador 'también' (por 1000 tokens),26.09262883235486,13.228809407153356,-49.30058794708476,disminuye en T2
+Pragmática,marcador 'entonces' (por 1000 tokens),9.784735812133073,17.1484566389025,75.25722684958352,aumenta en T2
+Pragmática,marcador 'porque' (por 1000 tokens),8.48010437051533,6.859382655560999,-19.11204914634606,disminuye en T2
+Pragmática,marcador 'digamos' (por 1000 tokens),7.1754729288975865,5.389514943655071,-24.889759921607062,disminuye en T2
+Pragmática,marcador 'pero' (por 1000 tokens),4.566210045662101,5.879470847623714,28.760411562959327,aumenta en T2
+Pragmática,marcador 'bueno' (por 1000 tokens),0.6523157208088715,1.9598236158745712,200.4409603135718,aumenta en T2
+Pragmática,marcador 'o sea' (por 1000 tokens),0.6523157208088715,1.9598236158745712,200.4409603135718,aumenta en T2
+Pragmática,marcador 'pues' (por 1000 tokens),0.6523157208088715,1.4698677119059285,125.33072023517884,aumenta en T2
+Estilística,muletilla 'eh' (por 1000 tokens),11.741682974559687,8.81920627143557,-24.889759921607062,disminuye en T2
+Estilística,muletilla 'este' (por 1000 tokens),0.6523157208088715,0.4899559039686428,-24.88975992160705,disminuye en T2
+Estilística,muletilla 'em' (por 1000 tokens),2.609262883235486,5.879470847623714,125.33072023517884,aumenta en T2
+Estilística,muletilla 'ah' (por 1000 tokens),12.393998695368559,9.309162175404214,-24.88975992160705,disminuye en T2
+Estilística,longitud media de intervención (palabras),80.6842105263158,102.05,26.480756686236127,aumenta en T2
+Estilística,autocorrecciones/fragmentos (por 1000 tokens),8.48010437051533,2.939735423811857,-65.33373534843402,disminuye en T2
+Estilística,repeticiones consecutivas (por 1000 tokens),6.523157208088715,5.389514943655071,-17.378735913767763,disminuye en T2

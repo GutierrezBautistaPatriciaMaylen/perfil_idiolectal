@@ -1,0 +1,12 @@
+﻿indicador,T1,T2
+oraciones (n),29.0,63.0
+longitud media (palabras),51.41379310344828,31.603174603174605
+longitud mediana,52.0,21.0
+longitud máxima,126.0,170.0
+oraciones simples (%),6.896551724137931,19.047619047619047
+oraciones compuestas (%),93.10344827586206,80.95238095238095
+oraciones con subordinación (%),93.10344827586206,79.36507936507937
+subordinadas por oración,5.275862068965517,3.253968253968254
+marcas de subordinación (SCONJ) por 100 palabras,3.6887994634473507,5.123053741838272
+coordinación verbal por oración,1.206896551724138,0.7142857142857143
+palabras por verbo conjugado,7.492462311557789,7.42910447761194
